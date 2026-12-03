@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>l1xygay</title>
+    <style>
+      :root { color-scheme: light dark; background: #fff; }
+      @media (prefers-color-scheme: dark) { :root { background: #010409; } }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      main {
+        display: grid;
+        gap: 24px;
+        width: min(720px, calc(100% - 32px));
+        margin-inline: auto;
+        padding-block: 24px;
+      }
+      img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+    </style>
+  </head>
+  <body>
+    <main aria-label="图片">
+      <img src="assets/image-1.jpg" width="531" height="651" alt="图片 1" decoding="async" fetchpriority="high">
+      <img src="assets/image-2.jpg" width="1280" height="1707" alt="图片 2" decoding="async" loading="lazy">
+      <img src="assets/animation.gif" width="720" height="720" alt="视频转换的动图" decoding="async" loading="lazy">
+    </main>
+  </body>
+</html>
